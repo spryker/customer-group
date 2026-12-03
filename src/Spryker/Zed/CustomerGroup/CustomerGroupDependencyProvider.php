@@ -112,6 +112,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupAssignmentFilterPluginInterface>
      */
     protected function getCustomerGroupAssignmentFilterPlugins(): array
@@ -129,6 +131,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupQueryExpanderPluginInterface>
      */
     protected function getCustomerGroupQueryExpanderPlugins(): array
@@ -235,6 +239,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupPostSavePluginInterface>
      */
     protected function getCustomerGroupPostSavePlugins(): array
@@ -243,6 +249,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupProviderPluginInterface>
      */
     protected function getCustomerGroupProviderPlugins(): array
@@ -251,6 +259,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupFormTabExpanderPluginInterface>
      */
     protected function getCustomerGroupFormTabExpanderPlugins(): array
@@ -259,6 +269,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupFormExpanderPluginInterface>
      */
     protected function getCustomerGroupFormExpanderPlugins(): array
@@ -267,6 +279,8 @@ class CustomerGroupDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Zed\CustomerGroupExtension\Dependency\Plugin\CustomerGroupViewExpanderPluginInterface>
      */
     protected function getCustomerGroupViewExpanderPlugins(): array
